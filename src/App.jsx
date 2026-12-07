@@ -3,9 +3,9 @@ import Navbar from './components/Navbar'
 import Mackbookpro from './components/Mackbookpro'
 import Mackbook from './components/Mackbook'
 import IphoneDou from './components/IphoneDou'
-import Imac from './components/Imac'
-import Iphone18 from './components/Iphone18'
 import ImacandIphon18Container from './components/ImacandIphon18Container'
+import Ipad from './components/Ipad'
+import Watch from './components/Watch'
 
 function App() {
   
@@ -15,9 +15,9 @@ function App() {
    <Mackbookpro/>
    <Mackbook/>
    <IphoneDou/>
-   {/* <Imac/>
-   <Iphone18/> */}
    <ImacandIphon18Container/>
+   <Ipad/>
+   <Watch/>
     </>
   )
 }
