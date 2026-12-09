@@ -6,7 +6,6 @@
     z-index: 2;
     font-family: Arial, Helvetica, sans-serif;
     margin-bottom: 10px;
-  
 }
 .watch-images-container,
 .watch-images-container img{
@@ -19,21 +18,20 @@
     object-position: center;
 }
 .watch-text-and-icon-container{
-    background-color: yellow;
     position: absolute;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     height: 500px;
+    width: 100%;
     top: 50px;
-    left: 0;
-    /* width: 100%; */
+    left: 50%;
+    transform: translateX(-50%);
     text-align: center;
     color: #ffffff;
     z-index: 1;
 }
 .watch-icon-container{
-    background-color: red;
 width: 100%;
 display: flex;
 justify-content: center;
@@ -46,36 +44,43 @@ justify-content: center;
     height: auto;
     text-align: center;
 }
-.imac-text h1{
-    font-size: 58px;
+.watch-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+.watch-text h2{
+    font-size: 24px;
     font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.3px;
     margin-top: 0;
     padding-top: 0;
     margin-bottom: 0;
     padding-bottom: 0;
+
 }
-.imac-text h2{
-    font-weight: 400;
-    line-height: 1.6;
-    margin-top: 0;
-    padding-top: 0;
-    margin-bottom: 0;
-    padding-bottom: 0;
+.watch-text h2 sup{
+    font-size: 14px;
+    line-height: 0;
 }
-.imac-btns{
+.watch-btns{
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 20px;
+    margin-top: 20px;
 }
-#imac-learn-btn{
+#watch-learn-btn{
     text-decoration: none;
     background-color: #087cff;
     color: #ffffff;
     padding: 10px 15px;
     border-radius:20px;
 }
-#imac-buy-btn{
+#watch-buy-btn{
     text-decoration: none;
     color: #087cff;
     padding: 10px 15px;

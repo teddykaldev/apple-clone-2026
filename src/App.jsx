@@ -4,8 +4,8 @@ import Mackbookpro from './components/Mackbookpro'
 import Mackbook from './components/Mackbook'
 import IphoneDou from './components/IphoneDou'
 import ImacandIphon18Container from './components/ImacandIphon18Container'
-import Ipad from './components/Ipad'
-import Watch from './components/Watch'
+import IpadandWatchContainer from './components/IpadandWatchContainer'
+import UpgradeandCardContainer from './components/UpgradeandCardContainer'
 
 function App() {
   
@@ -16,8 +16,8 @@ function App() {
    <Mackbook/>
    <IphoneDou/>
    <ImacandIphon18Container/>
-   <Ipad/>
-   <Watch/>
+   <IpadandWatchContainer/>
+   <UpgradeandCardContainer/>
     </>
   )
 }

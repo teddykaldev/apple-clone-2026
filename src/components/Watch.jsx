@@ -11,6 +11,8 @@ import largewatchicon from "../assets/images/icons/large-icons/large-watch-icon.
 function Watch(){
     return(
         <div className="watch-container">
+
+            
             <section className="watch-images-container">
                 <picture>
                     <source 
@@ -39,7 +41,7 @@ function Watch(){
                     </picture>
                 </div>
                 <div className="watch-text">
-                    <h2>The most accurate heart rate</h2>
+                    <h2>The most accurate heart rate</h2> 
                     <h2>sensing in a wearable.<sup>1</sup></h2>
                     <div className="watch-btns">
                         <a href="#" id="watch-learn-btn">Learn more</a>

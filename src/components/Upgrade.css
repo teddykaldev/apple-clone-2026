@@ -1,0 +1,88 @@
+.upgrade-container{
+    width: 100%;
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 10px;
+}
+.upgrade-video,
+.upgrade-images,
+.upgrade-images img{
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.upgrade-video,
+.upgrade-images{
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+.upgrade-video,
+.upgrade-images img{
+    object-fit: cover;
+    object-position: center;
+}
+.upgrade-text-and-icon-container{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: black;
+    z-index: 2;
+}
+.upgrade-icon-container{
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-bottom: 0;
+padding: 0;
+}
+.upgrade-icon-container picture,
+.upgrade-icon-container img{
+padding: 0;
+margin: 0;
+}
+.upgrade-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+.upgrade-text h2{
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.3px;
+    margin-top: 0;
+    padding-top: 0;
+    margin-bottom: 0;
+    padding-bottom: 0;
+
+}
+.upgrade-text h2 sup{
+    font-size: 10px;
+    line-height: 0;
+}
+.upgrade-btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+#upgrade-learn-btn{
+    text-decoration: none;
+    background-color: #087cff;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius:20px;
+}
