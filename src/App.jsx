@@ -6,6 +6,7 @@ import IphoneDou from './components/IphoneDou'
 import ImacandIphon18Container from './components/ImacandIphon18Container'
 import IpadandWatchContainer from './components/IpadandWatchContainer'
 import UpgradeandCardContainer from './components/UpgradeandCardContainer'
+import HomepageGallery from './components/HomepageGallery/HomepageGallery'
 
 function App() {
   
@@ -18,6 +19,7 @@ function App() {
    <ImacandIphon18Container/>
    <IpadandWatchContainer/>
    <UpgradeandCardContainer/>
+   <HomepageGallery/>
     </>
   )
 }
