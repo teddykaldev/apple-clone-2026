@@ -7,6 +7,7 @@ import ImacandIphon18Container from './components/ImacandIphon18Container'
 import IpadandWatchContainer from './components/IpadandWatchContainer'
 import UpgradeandCardContainer from './components/UpgradeandCardContainer'
 import HomepageGallery from './components/HomepageGallery/HomepageGallery'
+import LargeGallery from './components/HomepageGallery/LargeGallery/LargeGallery'
 
 function App() {
   
@@ -20,6 +21,7 @@ function App() {
    <IpadandWatchContainer/>
    <UpgradeandCardContainer/>
    <HomepageGallery/>
+   {/* <LargeGallery/> */}
     </>
   )
 }
